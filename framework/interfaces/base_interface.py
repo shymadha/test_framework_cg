@@ -4,7 +4,7 @@ class TestInterface(ABC):
     """
     Abstract base class defining the contract for all test interfaces.
 
-    Any communication interface used in the test framework (e.g., UART, SSH,
+   # Any communication interface used in the test framework (e.g., UART, SSH, 
     Telnet, JTAG, Serial, REST API, etc.) must inherit from this class and
     provide concrete implementations for the lifecycle methods:
       - connect()
